@@ -26,7 +26,7 @@ func _physics_process(delta: float) -> void:
 func _input(event: InputEvent) -> void:
 	if _input_action_dictionary.is_empty(): return
 	for action_name: String in _input_action_dictionary.keys():
-		if not event.is_action_pressed(action_name): return
+		if not event.is_action_pressed(action_name): continue
 		_input_action_dictionary[action_name].current_buffer = 0.0
 
 ## Add an input action to listen for.

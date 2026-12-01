@@ -27,7 +27,7 @@ func _on_options_button_pressed() -> void:
 	# do something here
 
 func _on_credits_button_pressed() -> void:
-	print("Showing options")
+	print("Showing credits")
 	#_set_buttons_enabled(false)
 	# do something here
 

@@ -15,7 +15,7 @@ func change_health(change_amount: int) -> void:
 
 func change_max_health(change_amount: int) -> void:
 	var previous_max: int = _max_health
-	_max_health = clamp(_max_health + change_amount, 0, 6)
+	_max_health = max(_max_health + change_amount, 1)
 	_current_health = clamp(_current_health, 0, _max_health)
 	if previous_max == _max_health: return
 	max_health_changed.emit(_max_health, previous_max)

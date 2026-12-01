@@ -22,6 +22,7 @@ The following additions have been made to the built-in UI inputs:
 - `UI Page Down`: Right Shoulder (Xbox RB / Sony R2)  
 ## Physics Layers
 - `Layer 1` = "World": A common layer that I use in every project.
+- `Layer 2` = "Player": The layer reserved for the Player object in any project where that applies.
 - `Layer 31` = Used by the `RigidBodyPickUp` component system. 
 - `Layer 32` = "Hit": Used by the hit collider system.
 ## Audio Busses
@@ -70,7 +71,7 @@ The following additions have been made to the built-in UI inputs:
 - `SceneTransitionManager`: A `CanvasLayer` scene with a simple interface to manage screen fade in/fade out between scene changes. 
 
 # Configuring DevUtils
-**DevUtils** is a lightweight developer console that can be accessed while the project is running in-editor in or in debug mode by pressing the `~` key. It comes with some general-purpose commands, but new commands can be added by updating the `/game/autoload/devutils/data/commands.json` file. For example:
+**DevUtils** is a lightweight developer console that can be accessed while the project is running in-editor in or in debug mode by pressing the `~` key. It comes with some general-purpose commands, but new commands can be added by updating the `/main/autoload/devutils/data/commands.json` file. For example:
 ```
 "NewCommandBase": {
 	"commandstring": {

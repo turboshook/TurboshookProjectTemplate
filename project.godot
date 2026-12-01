@@ -15,7 +15,7 @@ config/version="0.0.1"
 run/main_scene="uid://8va0kq0dccio"
 config/features=PackedStringArray("4.7")
 config/icon="uid://c1g1uce41601"
-config/turboshook_template_version="1.2.0"
+config/turboshook_template_version="1.2.1"
 
 [autoload]
 
@@ -71,5 +71,7 @@ ui_page_down={
 
 2d_physics/layer_1="World"
 3d_physics/layer_1="World"
+2d_physics/layer_2="Player"
+3d_physics/layer_2="Player"
 2d_physics/layer_32="Hit"
 3d_physics/layer_32="Hit"

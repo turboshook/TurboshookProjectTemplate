@@ -39,7 +39,7 @@ func _load_main_scene() -> void:
 	await screen_transition_manager.screen_fade_out().finished
 	_free_current_scene()
 	if not _main_scene_packed: 
-		printerr("game.gd @ _load_main_scene(): No PackedScene provided.")
+		printerr("main.gd @ _load_main_scene(): No PackedScene provided.")
 		return
 	var main_scene: Node = _main_scene_packed.instantiate()
 	current_scene_container.add_child(main_scene)

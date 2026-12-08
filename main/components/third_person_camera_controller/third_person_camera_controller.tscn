@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b75jxs1un2fn7"]
+
+[ext_resource type="Script" uid="uid://cjqbnuinlhauq" path="res://main/components/third_person_camera_controller/third_person_camera_controller.gd" id="1_01t4e"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_01t4e"]
+radius = 0.25
+
+[node name="ThirdPersonCameraController" type="Node3D" unique_id=1744616425]
+script = ExtResource("1_01t4e")
+x_offset = 1.0
+z_offset = 2.0
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1874602406]
+metadata/_edit_lock_ = true
+
+[node name="CameraObstructionCheck" type="ShapeCast3D" parent="." unique_id=1232787285]
+visible = false
+shape = SubResource("SphereShape3D_01t4e")
+target_position = Vector3(0, 0, 0)
+max_results = 1
+metadata/_edit_lock_ = true
+
+[node name="AimCast" type="RayCast3D" parent="." unique_id=603308575]
+visible = false
+target_position = Vector3(0, 0, -1)
+metadata/_edit_lock_ = true
